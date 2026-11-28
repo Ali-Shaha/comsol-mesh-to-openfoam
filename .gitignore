@@ -1,6 +1,5 @@
 __pycache__/
 *.msh
-*.nas
 *$py.class
 
 # Virtual environments
